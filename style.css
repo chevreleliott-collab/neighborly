@@ -1,0 +1,129 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333333;
+    background-color: #ffffff;
+}
+
+
+.navigation-principale {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 99;
+    background: white;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+.img-logo {
+    height: 42px;
+}
+
+.bouton-menu {
+    text-decoration: none;
+    font-weight: 600;
+    border: 2px solid #27AE60;
+    color: #27AE60;
+    padding: 7px 22px;
+    border-radius: 30px;
+}
+
+.bouton-menu:hover {
+    background: #27AE60;
+    color: white;
+}
+
+
+.entete-hero {
+    height: 100vh;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('banner.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.contenu-texte h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.couleur-verte {
+    color: #27AE60;
+}
+
+.contenu-texte p {
+    font-size: 19px;
+    margin-bottom: 30px;
+    max-width: 550px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.bouton-action {
+    display: inline-block;
+    background-color: #27AE60;
+    color: white;
+    text-decoration: none;
+    padding: 18px 40px;
+    border-radius: 40px;
+    font-weight: 700;
+    font-size: 17px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.bouton-action:hover {
+    background-color: #219150;
+    transform: scale(1.02);
+}
+
+
+.section-form {
+    background-color: #f7f7f7;
+    padding-top: 90px;
+    padding-bottom: 90px;
+    text-align: center;
+}
+
+.section-form h2 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.boite-centrale {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.cadre-typeform {
+    margin-top: 35px;
+    background: white;
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.05);
+    min-height: 500px;
+}
+
+
+.pied-de-page {
+    padding: 30px;
+    text-align: center;
+    color: #999;
+    font-size: 13px;
+}
